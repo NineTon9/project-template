@@ -1,0 +1,67 @@
+name: Documentation improvement
+description: Report missing, unclear, incorrect, or inaccessible documentation.
+title: '[Docs]: '
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Thank you for contributing to NineTon9 Community. Engineer the Extraordinary.
+
+        Help make project documentation accurate, usable, and accessible.
+
+        For suspected vulnerabilities, follow SECURITY.md in the repository root and use a verified private reporting route. Do not include sensitive details in this public form.
+  - type: textarea
+    id: location
+    attributes:
+      label: Affected documentation
+      description: Provide repository paths or page URLs and section names; identify the missing page
+        if needed.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and audience
+      description: Explain what is confusing, missing, incorrect, or inaccessible and who is affected.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested change
+      description: Describe the corrected explanation or example and any supporting context.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: State what readers should be able to understand or accomplish after the change.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation checklist or procedure
+      description: Describe how to verify links, example commands, expected output, and technical accuracy.
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility considerations
+      description: Consider heading structure, descriptive links, alternative text, plain language, and
+        non-visual explanations; explain if not applicable.
+    validations:
+      required: true
+  - type: checkboxes
+    id: submission-checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for related reports.
+          required: true
+        - label: This report contains no secrets, private data, or vulnerability details.
+          required: true
+        - label: I agree to follow the repository Code of Conduct.
+          required: true

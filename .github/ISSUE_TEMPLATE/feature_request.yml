@@ -1,0 +1,79 @@
+name: Feature request
+description: Propose a focused improvement with measurable acceptance criteria.
+title: '[Feature]: '
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Thank you for contributing to NineTon9 Community. Engineer the Extraordinary.
+
+        Focus on the user problem and desired outcome before proposing an implementation.
+
+        For suspected vulnerabilities, follow SECURITY.md in the repository root and use a verified private reporting route. Do not include sensitive details in this public form.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and intended users
+      description: Describe the unmet need, affected users or consumers, and current workaround.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed outcome and scope
+      description: Describe the desired behavior and explicit exclusions.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe other approaches or explain why the current behavior is insufficient.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable conditions for completion, including relevant failure behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Testing and validation
+      description: Suggest checks, platforms, and evidence needed to demonstrate success.
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility and inclusion
+      description: Describe accessibility needs or downstream impact; explain if not applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: documentation
+    attributes:
+      label: Documentation requirements
+      description: Identify usage examples, interface references, setup, or migration guidance needed.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Compatibility, privacy, and dependencies
+      description: Describe known constraints and risks without revealing sensitive information.
+    validations:
+      required: false
+  - type: checkboxes
+    id: submission-checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for related reports.
+          required: true
+        - label: This report contains no secrets, private data, or vulnerability details.
+          required: true
+        - label: I agree to follow the repository Code of Conduct.
+          required: true

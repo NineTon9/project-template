@@ -1,0 +1,96 @@
+name: Bug report
+description: Report reproducible incorrect behavior in a NineTon9 Community project.
+title: '[Bug]: '
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Thank you for contributing to NineTon9 Community. Engineer the Extraordinary.
+
+        Describe the behavior and provide a minimal reproduction with sanitized data.
+
+        For suspected vulnerabilities, follow SECURITY.md in the repository root and use a verified private reporting route. Do not include sensitive details in this public form.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem and impact
+      description: Describe what is broken, who is affected, and how often it occurs.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Affected version or revision
+      description: Provide a release, commit, or branch; say unknown if unavailable.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: List relevant operating system, browser, device, runtime, client, or service versions.
+        Do not include credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide numbered steps, prerequisites, and minimal synthetic input. Explain any reproduction
+        limits.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe the intended observable result.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Describe the observed result and any sanitized errors.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Add sanitized logs or screenshots with descriptive text. Remove personal data and secrets.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Suggested acceptance criteria and regression checks
+      description: Describe how to confirm the fix and relevant failure or edge cases.
+    validations:
+      required: false
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility impact
+      description: Describe effects on keyboard use, assistive technology, readability, or clients; indicate
+        not applicable where appropriate.
+    validations:
+      required: false
+  - type: textarea
+    id: documentation
+    attributes:
+      label: Documentation impact
+      description: Identify setup, usage, or troubleshooting guidance that may need updating.
+    validations:
+      required: false
+  - type: checkboxes
+    id: submission-checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for related reports.
+          required: true
+        - label: This report contains no secrets, private data, or vulnerability details.
+          required: true
+        - label: I agree to follow the repository Code of Conduct.
+          required: true

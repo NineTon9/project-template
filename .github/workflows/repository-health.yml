@@ -1,0 +1,24 @@
+name: Repository health
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: Repository health
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate required community documents
+        run: |
+          for file in README.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md; do
+            test -s "$file"
+          done
+          git diff-tree --check HEAD
